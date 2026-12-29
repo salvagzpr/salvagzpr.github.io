@@ -1,0 +1,2 @@
+# GitHub Pages no publica carpetas que empiecen por punto si no se piden.
+include: [".well-known"]

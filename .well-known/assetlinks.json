@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.salvagzpr.logos",
+    "sha256_cert_fingerprints": ["27:99:D8:C4:05:36:06:BE:2C:DC:AA:B2:63:2C:23:77:33:9A:4B:17:37:3E:88:9D:38:E0:11:F6:B6:D0:4C:A4"]
+  }
+}]
